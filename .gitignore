@@ -1,0 +1,4 @@
+LKS*.tft
+__pycache__/
+.venv/
+*.log
