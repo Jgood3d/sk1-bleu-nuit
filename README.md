@@ -1,5 +1,7 @@
 # SK1 Bleu nuit
 
+**Français** · [English](README.en.md) · [Português](README.pt.md)
+
 Interface **en français** pour l'écran d'origine de la **Two Trees SK1**, avec un programme ouvert qui parle à Moonraker et Klipper.
 
 ![Aperçu](docs/apercu.png)
@@ -8,8 +10,6 @@ Interface **en français** pour l'écran d'origine de la **Two Trees SK1**, avec
 > **Installation à vos risques.** L'écran est entièrement réécrit. Une coupure de courant, un mauvais modèle d'écran ou un fichier abîmé peuvent le rendre inutilisable. Ce projet n'a été installé que sur **une seule SK1** et n'est ni fait ni validé par Two Trees. Aucune garantie (voir la licence).
 >
 > **Le bouton STOP de l'écran passe par Klipper.** Il ne remplace pas l'interrupteur : ne laissez pas la machine chauffer sans surveillance.
-
-*English: French dark-blue UI for the stock Two Trees SK1 touchscreen (TJC4827X243_011C). It rewrites the screen firmware: use at your own risk and keep a backup of your original `LKS.tft`.*
 
 ## Fonctions
 - Températures, impression en cours, fichiers avec aperçus, pause, reprise, annulation
@@ -47,6 +47,8 @@ bash installer.sh essai                        # vérifie, sans toucher à l'éc
 bash installer.sh installer /chemin/LKS.tft    # environ 3 minutes
 ```
 
+Autres langues : ajoutez `--langue en` (anglais) ou `--langue pt` (portugais) à la fin.
+
 **Ne coupez pas le courant pendant l'envoi.** Si SSH se déconnecte, l'envoi continue.
 
 ### Premiers tests
@@ -71,6 +73,9 @@ Les textes fixes et les couleurs sont dans les images, le reste est dessiné par
 1. `cd source && pip install Pillow && python3 assets.py fontes sortie` génère les images et `layout.json`
 2. Dans [USART HMI](http://wiki.tjc1688.com/download/usart_hmi.html), ouvrez `ecran/sk1-bleu-nuit.HMI`, remplacez les 44 images **dans le même ordre**, gardez `page0.pic = 37`, compilez et exportez le `.tft`
 3. Copiez `layout.json` dans `programme/` et le `.tft` dans `ecran/`
+
+### Traductions
+Les textes sont dans `source/traductions.txt` (français | anglais | portugais). `python3 source/langues.py en` régénère `langues/en/` (Python 3.12 ou plus). Le `.tft` de cette langue se compile ensuite avec ses images. Les traductions anglaise et portugaise ont été simulées, mais pas encore relues par des natifs ni testées sur une vraie SK1 : corrections bienvenues.
 
 Les commentaires du code sont en portugais, comme dans le projet d'origine.
 

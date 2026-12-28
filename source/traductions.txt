@@ -1,0 +1,260 @@
+# français | English | português (Brasil)
+Prête|Ready|Pronta
+● Prête|● Ready|● Pronta
+Impression|Printing|Imprimindo
+En pause|Paused|Pausada
+Terminé|Done|Concluída
+Annulé|Cancelled|Cancelada
+Erreur|Error|Erro
+● Erreur|● Error|● Erro
+● Démarrage|● Starting|● Iniciando
+Chauffe|Heating|Aquecendo
+ne chauffe pas normalement|not heating as expected|não aquece como esperado
+buse|nozzle|bico
+plateau|bed|mesa
+contact perdu avec la carte|lost contact with the board|perdeu contato com a placa
+faites d'abord l'origine|home the axes first|faça o home primeiro
+mouvement hors limites|move out of range|movimento fora dos limites
+buse trop froide pour extruder|nozzle too cold to extrude|bico frio demais para extrudar
+retard de communication (Timer too close)|communication delay (Timer too close)|atraso de comunicação (Timer too close)
+sonde Z active avant la descente|Z probe triggered too early|sensor Z acionado antes de descer
+touchez encore pour confirmer|tap again to confirm|toque de novo para confirmar
+hors ligne|offline|sem rede
+cible |target |alvo 
+éteint|off|desligado
+chaud|hot|aquecida
+chauffe|heating|aquecendo
+fin |ends |fim 
+vent. |fan |vent. 
+ fichier| file| arquivo
+ couches| layers| camadas
+  ·  couche |  ·  layer |  ·  camada 
+Enregistré : |Saved: |Salvo: 
+enregistré : |saved: |salvo: 
+origine non faite|not homed|sem home
+Capteur : inactif|Sensor: off|Sensor: desligado
+Capteur : actif|Sensor: on|Sensor: ligado
+Capteur : filament présent|Sensor: filament present|Sensor: com filamento
+Capteur : pas de filament|Sensor: no filament|Sensor: sem filamento
+° (éteinte)|° (off)|° (desligado)
+Appliqué|Applied|Aplicado
+Non appliqué|Not applied|Não aplicado
+aucun relevé|no mesh|sem malha
+non calibré|not calibrated|não calibrado
+calibré|calibrated|calibrado
+Calibré|Calibrated|Calibrado
+allumée depuis |on for |ligada há 
+le G-code peut les modifier|G-code may change them|o G-code pode mudar
+  ·  glisser pour la suite|  ·  swipe for more|  ·  deslize para ver mais
+ glisser| swipe| deslize
+connecté|connected|conectada
+protégé|secured|protegida
+ouvert|open|aberta
+Câble réseau : connecté (|Ethernet: connected (|Cabo de rede: conectado (
+Câble réseau : non connecté|Ethernet: not connected|Cabo de rede: desconectado
+Nom du réseau masqué|Hidden network name|Nome da rede oculta
+Clé Wi-Fi "|Wi-Fi password "|Senha de "
+Wi-Fi inaccessible|Wi-Fi unavailable|Wi-Fi indisponível
+connecté, mais sans adresse IP|connected, but no IP|conectada, mas sem IP
+échec de connexion (clé ?)|failed (wrong password?)|não conectou (senha?)
+Attente de Moonraker…|Waiting for Moonraker…|Aguardando o Moonraker…
+Démarrage de Klipper…|Starting Klipper…|Iniciando o Klipper…
+Connexion…|Connecting…|Conectando…
+% terminé|% done|% concluído
+La tête se range et la chauffe se coupe.|The head parks and the heaters turn off.|O cabeçote estaciona e o aquecimento desliga.
+Impression en pause à la couche |Print paused at layer |Impressão pausada na camada 
+Impression en pause.|Print paused.|Impressão pausada.
+Changez le filament puis touchez Reprendre.|Change the filament, then tap Resume.|Troque o filamento e toque em Retomar.
+La buse a été réglée de |The nozzle was adjusted by |O bico foi ajustado em 
+Le Z-offset passe de |Z-offset goes from |O Z-offset passa de 
+ à | to | para 
+Klipper redémarrera quelques secondes.|Klipper will restart for a few seconds.|O Klipper reinicia por alguns segundos.
+Arrêt à la couche |Stopped at layer |Parou na camada 
+Arrêt|Stopped|Parou
+ sur | of | de 
+Contrôlez que l'objet tient au plateau.|Check that the part is firmly on the bed.|Confira se a peça está firme na mesa.
+Puis touchez Reprendre.|Then tap Resume.|Depois toque em Retomar.
+Klipper arrêté|Klipper stopped|Klipper parado
+Klipper a coupé les moteurs et la chauffe.|Klipper turned off motors and heaters.|O Klipper desligou motores e aquecimento.
+Motif : |Reason: |Motivo: 
+Impossible pendant l'impression|Not while printing|Indisponível ao imprimir
+impossible pendant l'impression|not while printing|indisponível ao imprimir
+moteurs coupés|motors off|motores desligados
+Macro en cours…|Macro running…|Executando macro…
+L'écran le proposera à la fin|Offered when the print ends|A tela pergunta no fim
+rien à enregistrer|nothing to save|nada para salvar
+Origine d'abord (x2 : forcer)|Home first (x2: force)|Home antes (x2: forçar)
+Mettez d'abord en pause|Pause the print first|Pause a impressão antes
+Chauffe annulée|Heating cancelled|Aquecimento cancelado
+Chauffe pour |Heating for |Aquecendo para 
+Choisissez un filament|Choose a filament|Escolha o filamento
+Chauffe puis |Heating, then |Aquece e depois 
+chargement…|loading…|carrega…
+retrait…|unloading…|descarrega…
+Buse trop froide (180° min.)|Nozzle too cold (180° min.)|Bico frio demais (mín. 180°)
+Chauffe, origine et mesure…|Heat, home and probe…|Aquece, home e medição…
+en cours…|running…|executando…
+Buse au centre du plateau|Nozzle at bed center|Bico no centro da mesa
+Le papier doit accrocher un peu|Paper should drag slightly|O papel deve raspar um pouco
+recherche des réseaux…|searching…|buscando redes…
+connexion à |connecting to |conectando a 
+connecté à |connected to |conectada a 
+Buse éteinte (5 min sans usage)|Nozzle off (idle 5 min)|Bico desligado (5 min parado)
+  ECHEC |  FAIL  |  FALHA 
+Pillow (apercus)|Pillow (thumbnails)|Pillow (miniaturas)
+port de l'ecran|screen port|porta da tela
+ dans | in | em 
+fichiers G-code|G-code files|arquivos G-code
+introuvable|not found|nao encontrado
+Wi-Fi (reglage depuis l'ecran)|Wi-Fi (set from the screen)|Wi-Fi (ajuste pela tela)
+sans effet sur l'impression|does not affect printing|nao afeta a impressao
+A VERIFIER : envoyez ce resultat|PLEASE CHECK the FAIL lines|VERIFIQUE as linhas FALHA
+TOUT EST BON|ALL GOOD|TUDO CERTO
+verifier le systeme sans toucher a l'ecran|check the system without touching the screen|verificar o sistema sem mexer na tela
+# --- images
+Buse|Nozzle|Bico
+Plateau|Bed|Mesa
+Cible 215°|Target 215°|Alvo 215°
+Cible 60°|Target 60°|Alvo 60°
+Imprimer|Print|Imprimir
+Déplacer|Move|Mover
+Température|Temperature|Temperatura
+Menu|Menu|Menu
+Reprendre|Resume|Retomar
+Pause|Pause|Pausar
+Restant|Remaining|Restante
+Fin 21:39|Ends 21:39|Fim 21:39
+Couche|Layer|Camada
+Vitesse|Speed|Velocidade
+Vent. 100%|Fan 100%|Vent. 100%
+Chaud|Hot|Aquecida
+Réglages|Tune|Ajustes
+Lumière|Light|Luz
+Annuler|Cancel|Cancelar
+Fichiers|Files|Arquivos
+36 fichiers|36 files|36 arquivos
+Imprimer ?|Print?|Imprimir?
+Durée estimée|Estimated time|Tempo estimado
+Filament|Filament|Filamento
+Hauteur|Height|Altura
+38,4 mm · 210 couches|38,4 mm · 210 layers|38,4 mm · 210 camadas
+Trancheur|Slicer|Fatiador
+Retour|Back|Voltar
+Prête  ·  192.168.1.100|Ready  ·  192.168.1.100|Pronta  ·  192.168.1.100
+Charger / Décharger|Load / Unload|Carregar / Descarregar
+Calibration|Calibration|Calibração
+Z-tilt, relief, offset|Z-tilt, mesh, offset|Z-tilt, malha, offset
+Ventilateurs|Fans|Ventoinhas
+Pièce, côté, filtre|Part, side, exhaust|Peça, lateral, exaustor
+Allumer / Éteindre|On / Off|Ligar / Desligar
+Réseau|Network|Rede
+Wi-Fi et IP|Wi-Fi and IP|Wi-Fi e IP
+Macros|Macros|Macros
+Commandes prêtes|Ready commands|Comandos prontos
+Moteurs|Motors|Motores
+Couper les moteurs|Motors off|Desligar motores
+Système|System|Sistema
+Versions, relance|Versions, restart|Versões, reiniciar
+Impression  ·  couche 45/210|Printing  ·  layer 45/210|Imprimindo  ·  camada 45/210
+Hauteur de buse|Nozzle height|Altura do bico
+Z-offset en direct|Live Z-offset|Z-offset ao vivo
+Enregistré : 1,094 mm|Saved: 1,094 mm|Salvo: 1,094 mm
+Baisser|Down|Baixar
+Monter|Up|Subir
+Descendre|Down|Baixar
+Pas|Step|Passo
+Débit|Flow|Fluxo
+Ventilateur|Fan|Ventoinha
+Enregistrer la hauteur|Save height|Salvar altura
+Possible à la fin de l'impression|Available when the print ends|Disponível ao fim da impressão
+Températures|Temperatures|Temperaturas
+Actuelle|Current|Atual
+Cible|Target|Alvo
+Préréglages|Presets|Predefinições
+Éteindre|Turn off|Desligar
+Origine|Home|Home
+Monte|Up|Sobe
+Descend|Down|Desce
+Pas (mm)|Step (mm)|Passo (mm)
+Origine complète|Home all|Home tudo
+Origine Z|Home Z|Home Z
+Vitesse XY 100 mm/s  ·  Z 10 mm/s|Speed XY 100 mm/s  ·  Z 10 mm/s|Velocidade XY 100 mm/s  ·  Z 10 mm/s
+Température de la buse|Nozzle temperature|Temperatura do bico
+Charger|Load|Carregar
+Chauffe puis pousse le filament|Heats, then feeds the filament|Aquece e empurra o filamento
+Décharger|Unload|Descarregar
+Chauffe puis retire le filament|Heats, then pulls the filament|Aquece e recolhe o filamento
+Extrusion manuelle|Manual extrusion|Extrusão manual
+Niveler le Z|Level Z|Nivelar Z
+3 moteurs (Z_TILT)|3 motors (Z_TILT)|3 motores (Z_TILT)
+Maillage|Bed mesh|Malha
+Relief du plateau|Bed surface map|Relevo da mesa
+Test du papier|Paper test|Teste do papel
+Accéléromètre|Accelerometer|Acelerômetro
+PID buse|Nozzle PID|PID do bico
+PID plateau|Bed PID|PID da mesa
+À 210°|At 210°|A 210°
+À 60°|At 60°|A 60°
+Connecté|Connected|Conectada
+Protégé|Secured|Protegida
+Ouvert|Open|Aberta
+Voisin_5G|Neighbor_5G|Vizinho_5G
+Maison|Home_WiFi|Casa
+Invités|Guests|Visitas
+Reseau_ouvert|Open_network|Rede_aberta
+Chercher|Search|Buscar
+Autre|Other|Outra
+Le réseau choisi est mémorisé et réutilisé au redémarrage.|The chosen network is saved and reused after a restart.|A rede escolhida fica salva e é usada ao reiniciar.
+Clé Wi-Fi "Maison"|Wi-Fi password "Home_WiFi"|Senha de "Casa"
+Connecter|Connect|Conectar
+Espace|Space|Espaço
+Allumée depuis 3 h 12|On for 3 h 12|Ligada há 3 h 12
+Écran|Screen|Tela
+Processeurs|Processors|Processadores
+Relancer Klipper|Restart Klipper|Reiniciar Klipper
+Relancer firmware|Restart firmware|Reiniciar firmware
+Redémarrer la SK1|Reboot the SK1|Reiniciar a SK1
+Le G-code peut les modifier|G-code may change them|O G-code pode mudar
+Pièce|Part|Peça
+Refroidit l'impression|Cools the print|Resfria a impressão
+Latéral|Side|Lateral
+Prévu (Side_fan)|Optional (Side_fan)|Opcional (Side_fan)
+Extraction|Exhaust|Exaustor
+Prévu (Filter_fan)|Optional (Filter_fan)|Opcional (Filter_fan)
+Tout éteindre|All off|Desligar todas
+1/2  ·  glisser pour la suite|1/2  ·  swipe for more|1/2  ·  deslize para ver mais
+Annuler l'impression ?|Cancel the print?|Cancelar a impressão?
+pot_couvercle_PLA · 62% terminé|pot_couvercle_PLA · 62% done|pot_couvercle_PLA · 62% concluído
+Continuer|Keep printing|Continuar
+Oui, annuler|Yes, cancel|Sim, cancelar
+Fin du filament|Out of filament|Fim do filamento
+Impression en pause à la couche 45.|Print paused at layer 45.|Impressão pausada na camada 45.
+Charger le filament|Load filament|Carregar filamento
+Arrêt d'urgence|Emergency stop|Parada de emergência
+Motif : la buse ne chauffe pas normalement|Reason: nozzle not heating as expected|Motivo: o bico não aquece como esperado
+Voir le détail|Details|Ver detalhes
+Démarrage…|Starting…|Iniciando…
+D'après l'interface libre de SanderEthx (GPL-3.0)|Based on the open-source UI by SanderEthx (GPL-3.0)|Baseado na interface livre de SanderEthx (GPL-3.0)
+Z-offset au papier|Paper Z-offset|Z-offset com papel
+Réglage au papier|Paper adjustment|Ajuste com papel
+1. Glissez une feuille sous la buse.|1. Slide a sheet under the nozzle.|1. Coloque uma folha sob o bico.
+2. Montez ou descendez jusqu'à ce|2. Move up or down until the|2. Suba ou baixe até o papel
+    que le papier accroche un peu.|    paper drags slightly.|    raspar um pouco.
+3. Touchez Valider.|3. Tap Accept.|3. Toque em Aceitar.
+Z actuel (mm)|Current Z (mm)|Z atual (mm)
+Attente de la sonde…|Waiting for the probe…|Aguardando o sensor…
+Valider|Accept|Aceitar
+Enregistrer la hauteur ?|Save the height?|Salvar a altura?
+La buse a été réglée de +0,050 mm.|The nozzle was adjusted by +0,050 mm.|O bico foi ajustado em +0,050 mm.
+Le Z-offset passe de 1,094 à 1,044 mm.|Z-offset goes from 1,094 to 1,044 mm.|O Z-offset passa de 1,094 para 1,044 mm.
+Enregistrer|Save|Salvar
+Ignorer|Ignore|Ignorar
+Impression interrompue|Interrupted print|Impressão interrompida
+Arrêt à la couche 54 sur 134 (Z 10,80 mm).|Stopped at layer 54 of 134 (Z 10,80 mm).|Parou na camada 54 de 134 (Z 10,80 mm).
+# --- envoi
+Ecran :|Screen:|Tela:
+ECHEC : l'ecran ne repond pas (rien n'a ete envoye).|FAILED: the screen does not answer (nothing was sent).|FALHA: a tela nao responde (nada foi enviado).
+ECHEC : modele d'ecran inattendu (rien n'a ete envoye).|FAILED: unexpected screen model (nothing was sent).|FALHA: modelo de tela inesperado (nada foi enviado).
+ECHEC : l'ecran a refuse l'envoi.|FAILED: the screen refused the upload.|FALHA: a tela recusou o envio.
+ECHEC : envoi interrompu a {} octets.|FAILED: upload stopped at {} bytes.|FALHA: envio interrompido em {} bytes.
+Envoi termine, l'ecran redemarre.|Upload finished, the screen restarts.|Envio concluido, a tela reinicia.

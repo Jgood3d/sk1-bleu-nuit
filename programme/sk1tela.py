@@ -1385,7 +1385,7 @@ class App:
             elif i < len(self.macros) and self.confirma("macro " + self.macros[i]):
                 self.gcode(self.macros[i])
                 self.origine = False             # la macro a pu bouger ou couper les moteurs
-                self.aviso = (f"{self.macros[i]} : en cours", time.monotonic() + 3)
+                self.aviso = ("Macro en cours…", time.monotonic() + 3)
         elif pg == "alerta_cancelar":
             if n == "sim":
                 self.gcode("CANCEL_PRINT")
@@ -1448,7 +1448,7 @@ class App:
             self.gcode(f"M106 S{max(0, min(100, v)) * 2.55:.0f}")
         elif n == "salvar_z":
             if self.imprimindo():
-                self.aviso = ("À la fin, l'écran proposera de l'enregistrer", time.monotonic() + 5)
+                self.aviso = ("L'écran le proposera à la fin", time.monotonic() + 5)
             elif abs((gm.get("homing_origin") or [0, 0, 0])[2]) < 0.0005:
                 self.aviso = ("rien à enregistrer", time.monotonic() + 3)
             elif self.confirma("salvar_z"):
@@ -1477,7 +1477,7 @@ class App:
                "z_mais": ("Z", 1), "z_menos": ("Z", -1)}
         if n in mov:
             if not self.origine and not self.confirma("sem_origine"):
-                self.aviso = ("Origine d'abord ! 2e appui : forcer", time.monotonic() + 4)
+                self.aviso = ("Origine d'abord (x2 : forcer)", time.monotonic() + 4)
                 return
             eixo, s = mov[n]
             f = 600 if eixo == "Z" else 6000
@@ -1497,7 +1497,7 @@ class App:
     def a_filamento(self, n):
         if self.estado() == "printing" and n != "sensor":
             # trocar a temperatura no meio da impressão estraga a peça; pausada pode
-            self.aviso = ("Impossible pendant l'impression (pause d'abord)", time.monotonic() + 4)
+            self.aviso = ("Mettez d'abord en pause", time.monotonic() + 4)
             return
         if n.startswith("material"):
             k = int(n[-1])
@@ -1518,7 +1518,7 @@ class App:
             elif self.material is not None:
                 temp = MATERIAIS[self.material][1]
             else:
-                self.aviso = ("Choisissez d'abord le filament (2 appuis)", time.monotonic() + 4)
+                self.aviso = ("Choisissez un filament", time.monotonic() + 4)
                 return
             self.mat_uso = time.monotonic()
             # ces macros n'attendent pas la chauffe et la config autorise l'extrusion a froid
@@ -1527,7 +1527,7 @@ class App:
             self.aviso = ("Chauffe puis " + ("chargement…" if n == "carregar" else "retrait…"), time.monotonic() + 20)
         elif n.startswith("extrudar"):
             if cur < 180:
-                self.aviso = ("Buse trop froide (180° minimum)", time.monotonic() + 4)
+                self.aviso = ("Buse trop froide (180° min.)", time.monotonic() + 4)
                 return
             if self.material is not None:
                 self.mat_uso = time.monotonic()
@@ -1552,7 +1552,7 @@ class App:
                 # altura de disparo com a temperatura; medido com a mesa fria, o bico
                 # ficava ~0,6 mm alto na impressão. A página do assistente abre sozinha.
                 self.gcode("M140 S60\nM104 S150\nM190 S60\nM109 S150\nG28\nPROBE_CALIBRATE")
-                self.aviso = ("Chauffe (60° et 150°), puis origine et mesure…",
+                self.aviso = ("Chauffe, origine et mesure…",
                               time.monotonic() + 240)
         elif n in cmds and self.confirma(n):
             self.gcode(cmds[n])
